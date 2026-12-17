@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Use this citation for the index. For research results, cite the article and edition in the corresponding volume."
+type: software
+title: "Information and Computation: Classical and Quantum"
+authors:
+  - family-names: "Yang"
+    given-names: "Yang-Guang"
+    orcid: "https://orcid.org/0000-0001-9236-7544"
+repository-code: "https://github.com/yangyangguang1991-tech/information-and-computation-classical-and-quantum"
+url: "https://yangyangguang1991-tech.github.io/information-and-computation-classical-and-quantum/"
+license:
+  - CC-BY-4.0
+  - MIT
+abstract: "A browser-based index of independently published research on the mathematical foundations of information and computation in classical and quantum systems."
